@@ -1,5 +1,5 @@
 {% set name = "large-image-source-gdal" %}
-{% set version = "1.37.0" %}
+{% set version = "1.37.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 2fd2c69d54dc1447721cc2fe754b5babcbd455cd17081d73c708f22ddc77fb9c
+  sha256: f4f93a6f91deb42634d4c9af204f768786f51e1288deea30a562e720a66369b8
 
 build:
   number: 0
